@@ -58,7 +58,7 @@ Benchmark Implementation  | [01]     | [02]     | [03]     | [04]     | [05]    
 [06] ssdeep-2.13          |   64.70% |   49.31% |   93.05% |  124.04% |  123.97% |  100.00% |   49.53%
 [07] ssdeep-master        |  130.61% |   99.55% |  187.85% |  250.43% |  250.28% |  201.88% |  100.00%
 
-## Consideration
+## Considerations
 
 * ssdeep-master and ffuzzypp-v4.0 are about twice as fast as ssdeep-2.13.
 * ssdeep-master is about the same speed as the latest version of ffuzzy++.
@@ -130,7 +130,7 @@ Benchmark Implementation  | [01]     | [02]     | [03]     | [04]     | [05]    
 [09] libfuzzy-2.13        |   91.44% |   55.14% |   49.04% |   13.83% |   10.03% |  105.22% |  106.81% |  104.62% |  100.00% |   51.41%
 [10] libfuzzy-master      |  177.85% |  107.26% |   95.39% |   26.89% |   19.50% |  204.66% |  207.75% |  203.49% |  194.51% |  100.00%
 
-### Consideration
+### Considerations
 
 * ffuzzy++ v4.0 is faster than libfuzzy (even if your implementation is inefficient). I recommend to use ffuzzy++ for comparison and clustering uses.
 * Reusing `digest_position_array_t` makes the program 37.91% faster (by average)
