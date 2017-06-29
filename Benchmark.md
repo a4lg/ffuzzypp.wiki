@@ -1,3 +1,9 @@
+ffuzzy++ is designed to be **fast**. It was my attempt to make clustering of malware samples faster (as it appears on [VirusShare-related archives](https://a4lg.com/downloads/vxshare/)). It is a testbed for fast fuzzy hashing and clustering techniques and I tested many optimizations on this implementation for ssdeep 2.13 and a development version which is going to be 2.14.
+
+I admit that ssdeep(-based hashing) is a fossil. Still, this is the Helix Fossil (of fuzzy hashing).
+
+Thanks to bit-parallel string processing algorithms and parsed digest object caching, ffuzzy++ 4.0 is an order of magnitude faster than ffuzzy++ 3.0 and ssdeep 2.13. I hope it helps your clustering-based research.
+
 # Test Environment
 
 * CPU  
